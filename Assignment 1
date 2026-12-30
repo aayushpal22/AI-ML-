@@ -1,0 +1,159 @@
+# Artificial Intelligence & Machine Learning – Basic Questions and Answers
+
+Ques 1. Define Artificial Intelligence (AI).
+
+Artificial Intelligence (AI) is a technology that allows computers and machines to think, learn, understand, and make decisions in a way similar to humans.
+
+In simple words, AI makes machines smart enough to perform tasks that normally require human intelligence.
+
+Real-life examples:
+- Google Assistant understands our voice and answers questions.
+- ChatGPT understands questions and generates answers.
+- Google Maps suggests the best route to reach a destination.
+- Face unlock recognizes our face and unlocks our phone.
+
+---
+
+Ques 2. What is Machine Learning (ML)?
+
+Machine Learning (ML) is a part of Artificial Intelligence that allows computers to learn from data and improve their performance without being explicitly programmed for every task.
+
+In simple words, Machine Learning means teaching a computer using examples and data so that it can identify patterns and make predictions on its own.
+
+Real-life examples:
+- YouTube recommends videos based on our watching history.
+- Gmail detects spam emails.
+- Amazon recommends products based on our shopping history.
+- Netflix suggests movies according to our interests.
+
+---
+Ques 3. Differentiate between AI and ML.
+
+Artificial Intelligence and Machine Learning are related to each other, but they are not the same.
+
+AI focuses on making machines intelligent, whereas ML focuses on teaching machines to learn from data.
+
+| Basis | Artificial Intelligence (AI) | Machine Learning (ML) |
+|---|---|---|
+| Meaning | Makes machines intelligent like humans. | Allows machines to learn from data. |
+| Goal | To perform intelligent tasks. | To learn patterns and make predictions. |
+| Scope | It is a broader concept. | It is a part of AI. |
+| Working | Uses different techniques to achieve intelligence. | Uses data and algorithms to learn. |
+| Data | Some AI systems can work using predefined rules. | Uses data to train models. |
+| Examples | Robotics, virtual assistants, self-driving systems. | Spam detection, price prediction, recommendations. |
+
+---
+
+Ques 4. What is Deep Learning?
+
+Deep Learning is a part of Machine Learning that uses artificial neural networks to learn from large amounts of data.
+
+These neural networks are inspired by the way the human brain processes information.
+
+In simple words, Deep Learning helps computers understand complex information such as images, videos, speech, and text.
+
+Real-life examples:
+- Face recognition in smartphones.
+- Voice recognition in Google Assistant.
+- Self-driving cars recognizing pedestrians.
+- ChatGPT understanding and generating human-like text.
+
+---
+
+Ques 5. What is Generative AI?
+
+Generative AI is a type of Artificial Intelligence that can create new content such as text, images, videos, music, and computer code based on the instructions given by users.
+
+In simple words, Generative AI is a technology that creates something new instead of only analysing existing information.
+
+Real-life examples:
+- ChatGPT generates text and answers.
+- DALL-E creates images from text descriptions.
+- GitHub Copilot helps developers write code.
+- AI tools generate videos from text prompts.
+
+---
+
+Ques 6. Explain Supervised Learning with an example.
+
+Supervised Learning is a type of Machine Learning in which a computer learns from labelled data.
+
+Labelled data means the information already contains the correct answers. The computer studies these examples and learns how to predict answers for new data.
+
+Example: Email Spam Detection
+---
+
+Ques 7. Explain Unsupervised Learning with an example.
+
+Unsupervised Learning is a type of Machine Learning in which a computer learns from data that does not have predefined labels or correct answers.
+
+The computer automatically finds patterns, similarities, and groups in the given data.
+
+Example: Customer Grouping
+---
+Ques 8. What is Reinforcement Learning?
+
+Reinforcement Learning is a type of Machine Learning in which a computer or machine learns by performing actions and receiving rewards or penalties.
+
+In simple words, the machine learns through trial and error. When it performs a good action, it receives a reward. When it performs a wrong action, it may receive a penalty.
+
+Example: Teaching a Robot to Walk
+---
+
+Ques 9. What is the difference between Classification and Regression?
+
+Classification and Regression are two important techniques of Supervised Machine Learning.
+
+The main difference is that Classification predicts categories, whereas Regression predicts numerical values.
+
+| Basis | Classification | Regression |
+|---|---|---|
+| Meaning | Predicts categories or classes. | Predicts numerical values. |
+| Output | Discrete values. | Continuous values. |
+| Purpose | To identify which category something belongs to. | To estimate a quantity or value. |
+| Examples | Spam or Not Spam. | House price prediction. |
+| Another example | Pass or Fail prediction. | Temperature prediction. |
+
+Example 1: Classification
+
+A model checks a student's marks and predicts whether the student will Pass or Fail.
+
+Output: Pass / Fail.
+
+Example 2: Regression
+
+A model studies the size, location, and other details of houses and predicts their prices.
+
+Output: ₹25 lakh, ₹40 lakh, ₹60 lakh, etc.
+
+---
+
+Ques 10. Why is Data Important in Machine Learning?
+
+Data is very important in Machine Learning because computers use data to learn patterns, understand information, and make predictions.
+
+Without proper data, a Machine Learning model cannot learn accurately.
+
+In simple words, data is like a teacher for a Machine Learning model. The better the quality of the data, the better the model can learn.
+
+Importance of Data:
+
+1. Learning: Data helps the model understand different patterns.
+2. Prediction: Models use learned information to predict future results.
+3. Accuracy: Good-quality data helps improve prediction accuracy.
+4. Decision Making: Data helps machines make better decisions.
+5. Improvement: More relevant training data can help a model improve.
+
+Example:
+Suppose we want to develop a model that predicts students' exam results.
+
+We provide the model with previous students' information, such as:
+- Study hours.
+- Attendance.
+- Previous exam marks.
+- Final exam results.
+
+The model studies this information and learns patterns. After training, it can estimate the performance of new students.
+
+
+----------------------------------------------------------------------------------------------------------------------------------
